@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="五子棋線上遊戲 — 雙人對弈，純 HTML/CSS/JS 打造，無需安裝即可遊玩。" />
+  <title>五子棋 Gomoku</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>五子棋</h1>
+    <p>雙人對弈 — 黑子先行，輪流落子。先連成五子的一方獲勝！</p>
+  </header>
+
+  <!-- Status -->
+  <div class="status-bar">
+    <span id="status-indicator" class="status-indicator black"></span>
+    <span id="status-text">輪到 黑子 落子</span>
+  </div>
+
+  <!-- Board -->
+  <div class="board-wrapper">
+    <div id="board" class="board"></div>
+  </div>
+
+  <!-- Controls -->
+  <div class="controls">
+    <button id="restart-btn" class="btn btn-primary">重新開始</button>
+  </div>
+
+  <!-- Win Modal -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="modal">
+      <h2 id="modal-title">🎉 獲勝！</h2>
+      <p id="modal-desc">恭喜！</p>
+      <button id="modal-btn" class="btn btn-primary">再來一局</button>
+    </div>
+  </div>
+
+  <footer class="footer">五子棋 Gomoku &copy; 2026</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
